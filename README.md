@@ -1,49 +1,33 @@
-# Loopstudios Landing Page
+# Frontend Mentor - Loopstudios Landing Page
 
-A simple practice project built with React, Vite, and Tailwind CSS.
+This is a practice project built as part of a Frontend Mentor challenge.
 
-## 📸 Screenshot
+## Preview
 
 ![Project Screenshot](./screenshots/desktop.png)
 
----
-
-## 🚀 Built With
+## Built with
 
 - React
 - Vite
 - Tailwind CSS
 
----
+## Features
 
-## ✨ Features
+- Responsive layout
+- Mobile navigation menu
+- Interactive image gallery
+- Clean and modern UI
 
-- Responsive Landing Page
-- Mobile Navigation Menu
-- Image Grid Section
-- Clean Layout
-- Practice Project
+## Purpose
 
----
+The purpose of this project was to practice:
 
-## 📦 Installation
+- React components
+- Responsive design
+- Tailwind CSS
+- Layout implementation from a design
 
-```bash
-npm install
-```
+## Challenge
 
-```bash
-npm run dev
-```
-
----
-
-## 🎯 Purpose
-
-This project was created for practice while learning React and Tailwind CSS.
-
----
-
-## 👨‍💻 Author
-
-GitHub:https://github.com/pooriagheychivand
+This project is based on the Frontend Mentor **Loopstudios Landing Page** challenge and was built for learning and practice purposes.
